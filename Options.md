@@ -25,17 +25,18 @@ en (english)
 <script type="text/javascript">
 $(function(){
 	$('date-picker').dtpicker({
-		"inline": true,
 		"locale": "ja"
 	});
 });
 </script>
 ```
 
-# Available locales
+### Available locales
 
-* en - English
-* ja - Japanese
+this option specify as below two characters.
+
+* en (English)
+* ja (Japanese)
 
 improved in future updates... 
 
