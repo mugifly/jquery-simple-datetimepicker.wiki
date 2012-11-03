@@ -1,7 +1,7 @@
 # Options
 See below for explanation, options of this library.
 
-## dateFormat
+# dateFormat
 
 ### Default value
 
