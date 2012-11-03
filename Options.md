@@ -1,9 +1,11 @@
 # Options
+See below for explanation, options of this library.
+
 [Wiki top](Home)
 
 ## dateFormat
 
-## format (example date: 2012-01-02 06:07)
+### format (example date: 2012-01-02 06:07)
 
 * YYYY: Year (Full) - ex: 2012
 * YY: Year (Century) - ex: 12
@@ -18,3 +20,4 @@
 
 ***
 
+[Wiki top](Home)
