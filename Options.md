@@ -76,7 +76,7 @@ You can specify output format (when using appendDtpicker() method for input-fiel
 
 ### Default value
 
-yyyy-mm-dd hh:mm
+YYYY-MM-DD hh:mm
 
 (This format varies, if your setting the "locale" option. For example, if "locale" option is "ja", this format will become "YYYY/MM/DD hh:mm". )
 
@@ -87,7 +87,7 @@ yyyy-mm-dd hh:mm
 <script type="text/javascript">
     $(function(){
         $('#date').appendDtpicker({
-            'dateFormat' : 'yyyy/mm/dd hh:mm'
+            'dateFormat' : 'YYYY/MM/DD hh:mm'
         });
     });
 </script>
