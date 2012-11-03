@@ -2,6 +2,7 @@
 See below for explanation, options of this library.
 
 # dateFormat
+You can specify output format (when using appendDtpicker() method for input-field).
 
 ### Default value
 
@@ -10,10 +11,10 @@ yyyy-mm-dd hh:mm
 ### Example of use
 
 ```html
-<div id="date_picker"> </div>
+<input type="text" id="date"> </div>
 <script type="text/javascript">
     $(function(){
-        $('#date_picker').dtpicker({
+        $('#date').appendDtpicker({
             'dateFormat' : 'yyyy/mm/dd hh:mm'
         });
     });
