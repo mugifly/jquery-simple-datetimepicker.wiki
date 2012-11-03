@@ -3,6 +3,10 @@ See below for explanation, options of this library.
 
 ## dateFormat
 
+### default
+
+yyyy-mm-dd hh:mm
+
 ### format (example date: 2012-01-02 06:07)
 
 * YYYY: Year (Full) - ex: 2012
