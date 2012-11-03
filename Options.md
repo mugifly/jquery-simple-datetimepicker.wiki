@@ -25,7 +25,7 @@ In that case...Sample output (input-field):
 
     2012/01/01 10:30
 
-[Caution] If an input-field is not empty, THIS OPTION becomes INVALID.
+__[Caution] If an input-field is not empty, THIS OPTION becomes INVALID.__
 
 ### Available format (example date: 2012-01-02 06:07)
 
