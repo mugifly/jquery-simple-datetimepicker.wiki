@@ -11,7 +11,7 @@ yyyy-mm-dd hh:mm
 ### Example of use
 
 ```html
-<input type="text" id="date"> </div>
+<input type="text" id="date">
 <script type="text/javascript">
     $(function(){
         $('#date').appendDtpicker({
@@ -24,6 +24,8 @@ yyyy-mm-dd hh:mm
 In that case...Sample output (input-field):
 
     2012/01/01 10:30
+
+[Caution] If an input-field is not empty, THIS OPTION becomes INVALID.
 
 ### Available format (example date: 2012-01-02 06:07)
 
