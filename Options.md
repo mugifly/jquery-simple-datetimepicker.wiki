@@ -1,6 +1,10 @@
 # Options
 See below for explanation, options of this library.
 
+These option is also able to combination use.
+
+***
+
 # current
 You can specify default current date.
 
