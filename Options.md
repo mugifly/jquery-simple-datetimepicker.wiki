@@ -5,6 +5,35 @@ These option is also able to combination use.
 
 ***
 
+# locale
+You can specify language(locale) on calendar.
+
+This setting is reflected by the following items:
+
+* Calendar
+    * Header (YYYY-MM)
+    * Days of the week (Su, Mo, Tu, We, Th, Fr, Sa)
+* dateFormat default value
+
+### Default value
+en (english)
+
+### Example of use
+
+```html
+<div id="date-picker"></div>
+<script type="text/javascript">
+$(function(){
+	$('date-picker').dtpicker({
+		"inline": true,
+		"locale": "ja"
+	});
+});
+</script>
+```
+
+***
+
 # current
 You can specify default current date.
 
