@@ -1,1 +1,1 @@
-Welcome to the jquery-simple-datetimepicker wiki!
+* [Documents/dateFormat] - about dateFormat option
