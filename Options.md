@@ -105,10 +105,10 @@ In that case...Sample output (input-field):
 * M: Month - ex: 1
 * DD: Day - ex: 02
 * D: Day - ex: 2
-* HH: Hour - ex: 06
-* H: Hour - ex: 6
-* MM: Hour - ex: 07
-* M: Hour - ex: 7
+* hh: Hour - ex: 06
+* h: Hour - ex: 6
+* mm: Minutes - ex: 07
+* m: Minutes - ex: 7
 
 ***
 
