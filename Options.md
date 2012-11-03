@@ -1,8 +1,6 @@
 # Options
 See below for explanation, options of this library.
 
-[Wiki top](Home)
-
 ## dateFormat
 
 ### format (example date: 2012-01-02 06:07)
