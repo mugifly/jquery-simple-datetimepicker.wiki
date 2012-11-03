@@ -2,4 +2,4 @@
 
 Documents for Using library and development.
 
-* [Options](options) - about options
+* Options - about options
