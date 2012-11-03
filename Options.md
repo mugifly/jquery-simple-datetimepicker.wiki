@@ -1,7 +1,10 @@
 # Options
 See below for explanation, options of this library.
-
 These option is also able to combination use.
+
+* locale
+* current
+* dateFormat
 
 ***
 
