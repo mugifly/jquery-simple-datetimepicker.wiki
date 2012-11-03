@@ -10,7 +10,7 @@ You can specify default current date.
 
 ### Default value
 
-Today current date
+It's current date and time.
 
 ### Example of use 
 
