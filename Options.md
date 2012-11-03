@@ -20,7 +20,7 @@ yyyy-mm-dd hh:mm
 </script>
 ```
 
-sample output:
+In that case...Sample output (input-field):
 
     2012/01/01 10:30
 
