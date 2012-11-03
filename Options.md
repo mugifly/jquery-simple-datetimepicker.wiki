@@ -1,6 +1,30 @@
 # Options
 See below for explanation, options of this library.
 
+# current
+You can specify default current date.
+
+### Default value
+
+Today current date
+
+### Example of use 
+
+```html
+<input type="text" id="date">
+<script type="text/javascript">
+    $(function(){
+        $('#date').appendDtpicker({
+            'current' : '2012-01-01 00:00'
+        });
+    });
+</script>
+```
+
+__[Caution] If an input-field is not empty, THIS OPTION becomes INVALID.__
+
+***
+
 # dateFormat
 You can specify output format (when using appendDtpicker() method for input-field).
 
@@ -24,8 +48,6 @@ yyyy-mm-dd hh:mm
 In that case...Sample output (input-field):
 
     2012/01/01 10:30
-
-__[Caution] If an input-field is not empty, THIS OPTION becomes INVALID.__
 
 ### Available format (example date: 2012-01-02 06:07)
 
