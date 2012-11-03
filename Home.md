@@ -1,1 +1,1 @@
-* [Documents/dateFormat] - about dateFormat option
+* [dateFormat](Documents/dateFormat) - about dateFormat option
