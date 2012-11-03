@@ -8,7 +8,7 @@ These option is also able to combination use.
 # locale
 You can specify language(locale) on calendar.
 
-This setting is reflected by the following items:
+This option is reflected by the following items:
 
 * Calendar
     * Header (YYYY-MM)
@@ -31,6 +31,13 @@ $(function(){
 });
 </script>
 ```
+
+# Available locales
+
+* en - English
+* ja - Japanese
+
+improved in future updates... 
 
 ***
 
