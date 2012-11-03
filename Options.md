@@ -3,11 +3,28 @@ See below for explanation, options of this library.
 
 ## dateFormat
 
-### default
+### Default value
 
 yyyy-mm-dd hh:mm
 
-### format (example date: 2012-01-02 06:07)
+### Example of use
+
+```html
+<div id="date_picker"> </div>
+<script type="text/javascript">
+    $(function(){
+        $('#date_picker').dtpicker({
+            'dateFormat' : 'yyyy/mm/dd hh:mm'
+        });
+    });
+</script>
+```
+
+sample output:
+
+    2012/01/01 10:30
+
+### Available format (example date: 2012-01-02 06:07)
 
 * YYYY: Year (Full) - ex: 2012
 * YY: Year (Century) - ex: 12
