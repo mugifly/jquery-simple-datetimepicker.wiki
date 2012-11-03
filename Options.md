@@ -36,7 +36,7 @@ You can specify output format (when using appendDtpicker() method for input-fiel
 
 yyyy-mm-dd hh:mm
 
-(This format varies, if your setting the "locale" option.)
+(This format varies, if your setting the "locale" option. For example, if "locale" option is "ja", this format will become "YYYY/MM/DD hh:mm". )
 
 ### Example of use
 
