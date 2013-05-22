@@ -42,6 +42,7 @@ this option specify as below two characters.
 
 * en (English)
 * ja (Japanese)
+* ru (Russian) - Thanks to: rdolgushin.
 
 improved in future updates... 
 
