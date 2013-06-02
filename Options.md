@@ -43,6 +43,7 @@ this option specify as below two characters.
 * en (English)
 * ja (Japanese)
 * ru (Russian) - Thanks to: rdolgushin.
+* br (Brazil) - Thanks to: Mauricio.
 
 improved in future updates... 
 
