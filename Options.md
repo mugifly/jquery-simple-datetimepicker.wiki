@@ -118,6 +118,12 @@ In that case...Sample output (input-field):
 # minute_interval
 You can change the interval of minute on timelist.
 
+### Default value
+
+30 minute. it means interval of each 30 minute.
+
+### Example of use
+
 ```html
 <input type="text" id="date">
 <script type="text/javascript">
@@ -131,7 +137,7 @@ You can change the interval of minute on timelist.
 
 ### Available value
 
-min: 5 ... max: 30. (default: 30 minute. it means interval of each 30 minute.)
+min: 5 ... max: 30.
 
 ***
 
