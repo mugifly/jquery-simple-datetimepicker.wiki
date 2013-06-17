@@ -4,6 +4,7 @@ See below for explanation, options of this library.
 * locale
 * current
 * dateFormat
+* minute_interval
 
 
 These option is also able to combination use.
@@ -111,6 +112,26 @@ In that case...Sample output (input-field):
 * h: Hour - ex: 6
 * mm: Minutes - ex: 07
 * m: Minutes - ex: 7
+
+***
+
+# minute_interval
+You can change the interval of minute on timelist.
+
+```html
+<input type="text" id="date">
+<script type="text/javascript">
+    $(function(){
+        $('#date').appendDtpicker({
+            'minute_interval' : 15
+        });
+    });
+</script>
+```
+
+### Available value
+
+min: 5 ... max: 30. (default: 30 minute. it means interval of each 30 minute.)
 
 ***
 
