@@ -5,6 +5,7 @@ See below for explanation, options of this library.
 * current
 * dateFormat
 * minute_interval
+* firstDayOfWeek
 
 
 These option is also able to combination use.
@@ -140,5 +141,34 @@ You can change the interval of minute on timelist.
 min: 5 ... max: 30.
 
 ***
+
+# firstDayOfWeek
+Set the first day of the week displayed in the calendar
+
+### Default value
+
+0
+
+### Example of use
+
+```html
+<input type="text" id="date">
+<script type="text/javascript">
+    $(function(){
+        $('#date').appendDtpicker({
+            'firstDayOfWeek' : 1
+        });
+    });
+</script>
+```
+
+### Available value
+
+min: 0 ... max: 6.
+
+* 0 = Sunday
+* 1 = Monday
+* 2 = Tuesday
+* etc.
 
 [Wiki top](Home)
