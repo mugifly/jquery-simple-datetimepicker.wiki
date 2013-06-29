@@ -4,7 +4,7 @@ See below for explanation, options of this library.
 * locale
 * current
 * dateFormat
-* minute_interval
+* minuteInterval
 * firstDayOfWeek
 
 
@@ -116,7 +116,7 @@ In that case...Sample output (input-field):
 
 ***
 
-# minute_interval
+# minuteInterval
 You can change the interval of minute on timelist.
 
 ### Default value
@@ -130,7 +130,7 @@ You can change the interval of minute on timelist.
 <script type="text/javascript">
     $(function(){
         $('#date').appendDtpicker({
-            'minute_interval' : 15
+            'minuteInterval' : 15
         });
     });
 </script>
