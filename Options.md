@@ -42,10 +42,13 @@ $(function(){
 
 this option specify as below two characters.
 
-* en (English)
-* ja (Japanese)
-* ru (Russian) - Thanks to: rdolgushin.
-* br (Brazil) - Thanks to: Mauricio.
+* "en" : English (default)
+* "ja" : Japanese
+* "ru" : Russian - Thanks to: rdolgushin. (v1.1.3-)
+* "br" : Brazil - Thanks to: Mauricio. (v1.1.4-)
+* "cn" : Chinese - Thanks to: jasonslyvia (v1.3.0-)
+* "de" : German - Thanks to: rtakeda (v1.3.0-)
+* "id" : Bahasa Indonesia - Thanks to: robzlabz (v1.4.0-)
 
 improved in future updates... 
 
