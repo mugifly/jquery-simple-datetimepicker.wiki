@@ -6,7 +6,8 @@ Documents for Using library and development.
 
 ### Version
 
-* Latest released version: please see [released tags](https://github.com/mugifly/jquery-simple-datetimepicker/releases).
+* Released version:
+    * Please see [released tags](https://github.com/mugifly/jquery-simple-datetimepicker/releases).
 * Development version:
     * 1.5.0 - in [1.5.x branch](https://github.com/mugifly/jquery-simple-datetimepicker/tree/1.5.x)
     * 2.0.0 - in [2.0.x branch](https://github.com/mugifly/jquery-simple-datetimepicker/tree/2.0.x)
