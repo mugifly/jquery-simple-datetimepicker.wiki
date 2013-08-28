@@ -49,6 +49,9 @@ this option specify as below two characters.
 * "cn" : Chinese - Thanks to: jasonslyvia (v1.3.0-)
 * "de" : German - Thanks to: rtakeda (v1.3.0-)
 * "id" : Bahasa Indonesia - Thanks to: robzlabz (v1.4.0-)
+* "tr" : Turkish - Thanks to: myfell (v1.5.0-)
+* "sv" : Swedish - Thanks to: MacDknife (v1.5.0-)
+* "es" : Spanish - Thanks to: maw (v1.5.0-)
 
 improved in future updates... 
 
