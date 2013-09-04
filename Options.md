@@ -5,7 +5,7 @@ See below for explanation, options of this library.
 * [current](Options#current)
 * [dateFormat](Options#dateformat)
 * [minuteInterval](Options#minuteinterval)
-* [firstDayOfWeek](Options#firstdayofWeek)
+* [firstDayOfWeek](Options#firstdayofweek)
 * [closeOnSelected](Options#closeonselected)
 
 
