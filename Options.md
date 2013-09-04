@@ -1,12 +1,12 @@
 # Options
 See below for explanation, options of this library.
 
-* [locale](/Options#locale)
-* [current](/Options#current)
-* [dateFormat](/Options#dateFormat)
-* [minuteInterval](/Options#minuteInterval)
-* [firstDayOfWeek](/Options#firstDayOfWeek)
-* [closeOnSelected](/Options#closeOnSelected)
+* [locale](Options#locale)
+* [current](Options#current)
+* [dateFormat](Options#dateFormat)
+* [minuteInterval](Options#minuteInterval)
+* [firstDayOfWeek](Options#firstDayOfWeek)
+* [closeOnSelected](Options#closeOnSelected)
 
 
 These option is also able to combination use.
