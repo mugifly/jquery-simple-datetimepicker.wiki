@@ -183,6 +183,8 @@ min: 0 ... max: 6.
 # closeOnSelected
 Close (Disappear) the picker when selected date & time.
 
+This option is available when the picker has appended to input-field.
+
 ### Default value
 
 false
