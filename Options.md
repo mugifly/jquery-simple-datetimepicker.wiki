@@ -179,7 +179,7 @@ min: 0 ... max: 6.
 * etc.
 
 # closeOnSelected
-Close the picker when selected date & time.
+Close (Disappear) the picker when selected date & time.
 
 ### Default value
 
@@ -188,5 +188,7 @@ false
 ### Available value
 
 true / false
+
+----
 
 [Wiki top](Home)
