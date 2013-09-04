@@ -178,6 +178,8 @@ min: 0 ... max: 6.
 * 2 = Tuesday
 * etc.
 
+***
+
 # closeOnSelected
 Close (Disappear) the picker when selected date & time.
 
