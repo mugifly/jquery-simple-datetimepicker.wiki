@@ -16,7 +16,7 @@ These option is also able to combination use.
 # locale
 You can specify language(locale) on calendar.
 
-This option is reflected by the following items:
+This option is reflected to the following items:
 
 * Calendar
     * Header (YYYY-MM)
