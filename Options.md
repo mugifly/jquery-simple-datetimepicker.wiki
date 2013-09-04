@@ -6,6 +6,7 @@ See below for explanation, options of this library.
 * dateFormat
 * minuteInterval
 * firstDayOfWeek
+* closeOnSelected
 
 
 These option is also able to combination use.
@@ -176,5 +177,16 @@ min: 0 ... max: 6.
 * 1 = Monday
 * 2 = Tuesday
 * etc.
+
+# closeOnSelected
+Close the picker when selected date & time.
+
+### Default value
+
+false
+
+### Available value
+
+true / false
 
 [Wiki top](Home)
