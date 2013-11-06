@@ -23,5 +23,5 @@ Documents for Using library and development.
 
 #### Tag and Branch
 
-* Branch: X.X.x (example: 1.0.x)
+* Branch: X.X.x (example: 1.0.x). However, mainstream (will released at next) development version has committed to the [master branch](https://github.com/mugifly/jquery-simple-datetimepicker/tree/master).
 * Tag: X.X.X (example: 1.0.0) - It's just a released version.
