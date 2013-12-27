@@ -10,7 +10,7 @@ Documents for Using library and development.
 * Released version:
     * Please see [released tags](https://github.com/mugifly/jquery-simple-datetimepicker/releases).
 * Development version:
-    * 1.10.0 - in [master branch](https://github.com/mugifly/jquery-simple-datetimepicker/tree/master)
+    * 1.10.0 - in [master branch](https://github.com/mugifly/jquery-simple-datetimepicker/tree/master) (main stream)
     * 2.0.0 - in [2.0.x branch](https://github.com/mugifly/jquery-simple-datetimepicker/tree/2.0.x)
 
 ### Versioning and Branch / Tag name rule
