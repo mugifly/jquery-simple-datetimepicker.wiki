@@ -8,15 +8,14 @@ See below for explanation, options of this library.
 * [firstDayOfWeek](Options#firstdayofweek)
 * [closeOnSelected](Options#closeonselected)
 
-
-These option is also able to combination use.
+These options are also able to be used in combination.
 
 ***
 
 # locale
 You can specify language(locale) on calendar.
 
-This option is reflected to the following items:
+This option is reflected in changing the following items:
 
 * Calendar
     * Header (YYYY-MM)
@@ -41,7 +40,7 @@ $(function(){
 
 ### Available locales
 
-this option specify as below two characters.
+Specify this option as two of the below characters.
 
 * "en" : English (default)
 * "ja" : Japanese
@@ -63,7 +62,7 @@ You can specify default current date.
 
 ### Default value
 
-It's current date and time.
+The current date and time.
 
 ### Example of use 
 
@@ -128,7 +127,7 @@ You can change the interval of minute on timelist.
 
 ### Default value
 
-30 minute. it means interval of each 30 minute.
+30. This means the interval will be 30 minutes between each option on the timelist.
 
 ### Example of use
 
@@ -181,7 +180,7 @@ min: 0 ... max: 6.
 ***
 
 # closeOnSelected
-Close (Disappear) the picker when selected date & time.
+Close (disappear) the picker when the date & time have been selected.
 
 This option is available when the picker has appended to input-field.
 
