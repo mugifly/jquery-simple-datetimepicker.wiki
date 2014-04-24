@@ -5,6 +5,12 @@ Documents for Using library and development.
 * [Options](wiki/Options) - about options
 * [The jQuery Plugin Registry](http://plugins.jquery.com/simple-dtpicker/) - external link
 
+## Testing
+
+Automated testing on Travis-CI: [![Build Status](https://travis-ci.org/mugifly/jquery-simple-datetimepicker.svg?branch=master)](https://travis-ci.org/mugifly/jquery-simple-datetimepicker)
+
+Please see a README file: https://github.com/mugifly/jquery-simple-datetimepicker/blob/master/README.md
+
 ## Version
 
 * Released version:
