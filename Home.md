@@ -16,7 +16,7 @@ Please see a README file: https://github.com/mugifly/jquery-simple-datetimepicke
 * Released version:
     * Please see [released tags](https://github.com/mugifly/jquery-simple-datetimepicker/releases).
 * Development version:
-    * 1.11.0 - in [master branch](https://github.com/mugifly/jquery-simple-datetimepicker/tree/master) (main stream)
+    * 1.12.0 - in [master branch](https://github.com/mugifly/jquery-simple-datetimepicker/tree/master) (main stream)
     * 2.0.0 - in [2.0.x branch](https://github.com/mugifly/jquery-simple-datetimepicker/tree/2.0.x)
 
 ### Versioning and Branch / Tag name rule
