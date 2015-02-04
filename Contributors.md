@@ -54,3 +54,6 @@ Thank you to:
 * [ignatiusreza](https://github.com/ignatiusreza)
 * [jmnote](https://github.com/jmnote)
 * [mpuusaar](https://github.com/mpuusaar)
+* [greenformatics-peter](https://github.com/greenformatics-peter)
+* [UziTech](https://github.com/UziTech)
+* [vagyriag](https://github.com/vagyriag)
