@@ -52,3 +52,4 @@ Thank you to:
 * [fergardi](https://github.com/fergardi)
 * goti2
 * [ignatiusreza](https://github.com/ignatiusreza)
+* [jmnote](https://github.com/jmnote)
