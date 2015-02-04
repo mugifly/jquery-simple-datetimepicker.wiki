@@ -2,6 +2,7 @@
 
 Documents for Using library and development.
 
+* [Contributors](wiki/Contributors) - Thanks
 * [Options](wiki/Options) - about options
 * [The jQuery Plugin Registry](http://plugins.jquery.com/simple-dtpicker/) - external link
 
