@@ -57,3 +57,4 @@ Thank you to:
 * [greenformatics-peter](https://github.com/greenformatics-peter)
 * [UziTech](https://github.com/UziTech)
 * [vagyriag](https://github.com/vagyriag)
+* [HelgeSverre](https://github.com/HelgeSverre)
