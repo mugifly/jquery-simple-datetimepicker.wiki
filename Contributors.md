@@ -59,3 +59,4 @@ Thank you to:
 * [vagyriag](https://github.com/vagyriag)
 * [HelgeSverre](https://github.com/HelgeSverre) 
 * [Ochita](https://github.com/Ochita)
+* [ssalcio](https://github.com/ssalcio)
