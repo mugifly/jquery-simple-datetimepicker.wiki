@@ -8,7 +8,7 @@ Thank you to:
 * [Mauricio](http://www.mauricioprof.com/)
 * [AndAniCalik](https://twitter.com/AndAniCalik)
 * [jasonslyvia](https://github.com/jasonslyvia)
-* [concept1hundred](https://github.com/concept1hundred)
+* [thisispiers](https://github.com/thisispiers)
 * [rtakeda](https://github.com/rtakeda)
 * [insonifi](https://github.com/insonifi)
 * [thisispiers](https://github.com/thisispiers)
