@@ -60,3 +60,4 @@ Thank you to:
 * [HelgeSverre](https://github.com/HelgeSverre) 
 * [Ochita](https://github.com/Ochita)
 * [ssalcio](https://github.com/ssalcio)
+* [Rodrigo Silva (royzrj)](https://github.com/royzrj)
