@@ -7,9 +7,12 @@ A documents for development of [jquery-simple-datatimepicker](https://github.com
 
 ## Distribution systems
 
-* Git: ``$ git clone https://github.com/mugifly/jquery-simple-datetimepicker.git``
-* Bower: ``$ bower install jquery-simple-datetimepicker``
-* The jQuery Plugin Registry: http://plugins.jquery.com/simple-dtpicker/ (deprecated)
+* **For user:** (Stable version)
+    * GitHub: [Relases page](https://github.com/mugifly/jquery-simple-datetimepicker/releases)
+    * Bower: ``$ bower install jquery-simple-datetimepicker``
+    * The jQuery Plugin Registry: http://plugins.jquery.com/simple-dtpicker/ (deprecated)
+* **For developers:** (Development version)
+    * Git: ``$ git clone https://github.com/mugifly/jquery-simple-datetimepicker.git``
 
 ## Version and Example page
 
