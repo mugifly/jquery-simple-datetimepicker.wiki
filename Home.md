@@ -1,6 +1,6 @@
 # jquery-simple-datatimepicker Wiki
 
-A documents for development of this library.
+A documents for development of [jquery-simple-datatimepicker](https://github.com/mugifly/jquery-simple-datetimepicker).
 
 * [Contributors](wiki/Contributors) - Thanks
 * [Options](wiki/Options) - about options
