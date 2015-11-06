@@ -17,7 +17,7 @@ Please see a README file: https://github.com/mugifly/jquery-simple-datetimepicke
 * Released version: Please see [released tags](https://github.com/mugifly/jquery-simple-datetimepicker/releases) page. 
     * Examples: http://mugifly.github.com/jquery-simple-datetimepicker
 * Development version: v1.13.0 in [master branch](https://github.com/mugifly/jquery-simple-datetimepicker/tree/master)
-    * Examples: http://jq-simple-dtpicker-gh-master.herokuapp.com/jquery.simple-dtpicker.html (Auto deployed from master branch)
+    * Examples: http://jq-simple-dtpicker-gh-master.herokuapp.com/jquery.simple-dtpicker.html (automatic deployed from master branch)
 
 ### Versioning and Branch / Tag name rule
 
