@@ -1,10 +1,14 @@
 ## jquery-simple-datatimepicker Wiki
 
-Documents for Using library and development.
+A documents for development of this library.
 
 * [Contributors](wiki/Contributors) - Thanks
 * [Options](wiki/Options) - about options
-* [The jQuery Plugin Registry](http://plugins.jquery.com/simple-dtpicker/) - external link
+
+## Distributions
+
+* Bower: ``$ bower install jquery-simple-datetimepicker``
+* The jQuery Plugin Registry: http://plugins.jquery.com/simple-dtpicker/ (deprecated)
 
 ## Version and Example page
 
