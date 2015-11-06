@@ -5,7 +5,7 @@ A documents for development of [jquery-simple-datatimepicker](https://github.com
 * [Contributors](wiki/Contributors) - Thanks
 * [Options](wiki/Options) - about options
 
-## Distribution systems
+## Get started
 
 * **For user:** (Stable version)
     * GitHub: [Relases page](https://github.com/mugifly/jquery-simple-datetimepicker/releases)
