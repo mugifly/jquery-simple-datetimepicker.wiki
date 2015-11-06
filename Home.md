@@ -1,4 +1,4 @@
-## jquery-simple-datatimepicker Wiki
+# jquery-simple-datatimepicker Wiki
 
 A documents for development of this library.
 
