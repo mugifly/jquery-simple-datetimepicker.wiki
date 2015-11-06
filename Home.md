@@ -2,7 +2,7 @@
 
 A documents for development of [jquery-simple-datatimepicker](https://github.com/mugifly/jquery-simple-datetimepicker).
 
-* [Contributors](wiki/Contributors) - Thanks
+* [Contributors](wiki/Contributors) - Thanks for commiters :)
 
 ## Get started
 
