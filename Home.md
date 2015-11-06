@@ -28,6 +28,19 @@ Documents for Using library and development.
 
 ## Testing
 
-Automated testing on Travis-CI: [![Build Status](https://travis-ci.org/mugifly/jquery-simple-datetimepicker.svg?branch=master)](https://travis-ci.org/mugifly/jquery-simple-datetimepicker)
+### Automated test on Travis-CI
 
-Please see a README file: https://github.com/mugifly/jquery-simple-datetimepicker/blob/master/README.md
+Automated testing on Travis-CI: [![Build Status](https://travis-ci.org/mugifly/jquery-simple-datetimepicker.svg?branch=master)](https://travis-ci.org/mugifly/jquery-simple-datetimepicker) (master branch)
+
+### Local test
+
+To run a test in your local, you must install [Node.js](http://nodejs.org/) (that includes the **npm** command).
+Then please run the following commands:
+
+    $ sudo npm install -g grunt-cli
+    $ npm install
+    $ grunt test
+
+The test scripts which based on [QUnit](https://qunitjs.com/) testing framework has included in [t/](https://github.com/mugifly/jquery-simple-datetimepicker/tree/master/t) directory.
+
+Thank you.
