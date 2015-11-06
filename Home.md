@@ -12,13 +12,12 @@ Automated testing on Travis-CI: [![Build Status](https://travis-ci.org/mugifly/j
 
 Please see a README file: https://github.com/mugifly/jquery-simple-datetimepicker/blob/master/README.md
 
-## Version
+## Version and Example page
 
-* Released version:
-    * Please see [released tags](https://github.com/mugifly/jquery-simple-datetimepicker/releases).
-* Development version:
-    * 1.13.0 - in [master branch](https://github.com/mugifly/jquery-simple-datetimepicker/tree/master) (main stream)
-    * 2.0.0 - in [2.0.x branch](https://github.com/mugifly/jquery-simple-datetimepicker/tree/2.0.x)
+* Released version: Please see [released tags](https://github.com/mugifly/jquery-simple-datetimepicker/releases) page. 
+    * Examples: http://mugifly.github.com/jquery-simple-datetimepicker
+* Development version: v1.13.0 in [master branch](https://github.com/mugifly/jquery-simple-datetimepicker/tree/master)
+    * Examples: http://jq-simple-dtpicker-gh-master.herokuapp.com/jquery.simple-dtpicker.html (Auto deployed from master branch)
 
 ### Versioning and Branch / Tag name rule
 
