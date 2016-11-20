@@ -61,3 +61,4 @@ Thank you to:
 * [Ochita](https://github.com/Ochita)
 * [ssalcio](https://github.com/ssalcio)
 * [Rodrigo Silva (royzrj)](https://github.com/royzrj)
+* [HurSungYun](https://github.com/HurSungYun)
